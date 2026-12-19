@@ -68,7 +68,7 @@ function structuredData(
           name: 'LLM Wiki',
           applicationCategory: 'DeveloperApplication',
           operatingSystem: 'Cross-platform',
-          softwareVersion: '3.0.0',
+          softwareVersion: '3.1.1',
           description,
           url,
           codeRepository: repo,
@@ -213,7 +213,7 @@ export default withMermaid(
           activeMatch: '^/(integrations|agents)',
         },
         {
-          text: 'v3.0.0',
+          text: 'v3.1',
           items: [
             { text: 'Upgrade to v3', link: '/upgrade' },
             { text: 'Changelog', link: `${repo}/blob/main/CHANGELOG.md` },
