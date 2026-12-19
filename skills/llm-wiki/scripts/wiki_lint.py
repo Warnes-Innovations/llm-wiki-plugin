@@ -244,7 +244,7 @@ def lint(pages: list[dict], soft_cap: int, hard_cap: int, required_fm: list[str]
                 findings["missing_frontmatter"].append({"path": p["rel_path"], "missing": missing})
 
             # A `sensitivity` value is checked against the taxonomy, not merely for
-            # presence. Presence alone would let `privilged` — or any other typo — read
+            # presence. Presence alone would let `privilged` — or any other typo — read  # codespell:ignore
             # as a classified page, which is worse than an unclassified one: the page
             # LOOKS handled, so nobody looks at it again. Only validated when the wiki
             # has opted in by making the field required (see SCHEMA.md).

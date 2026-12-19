@@ -9,6 +9,24 @@
 #   re-use      — the hyphenated form is correct English, not a misspelling of
 #                 "reuse"; used in a wiki_graph_lint.py comment about reusing
 #                 extract's build_nodes/build_edges.
+#   re-uses     — the conjugated form of the same hyphenated word; used in
+#                 integrations/paperclip/plugin/src/manifest.ts ("the worker
+#                 re-uses the same shape"). codespell matches the exact
+#                 flagged token, so `re-use` in this list does not suppress
+#                 `re-uses` — it must be listed separately.
+#   afterAll    — the vitest lifecycle hook API (afterAll), not the phrase
+#                 "after all"; imported and called across the Paperclip test
+#                 suite. Suppressing it hides only the exact API token, not a
+#                 genuine "after all" in prose.
+#   caf         — a URL-encoded substring of "café" in a href.spec.ts fixture
+#                 (("#caf%C3%A9..."), not the word "calf".
+#   ans         — a Mermaid diagram node id in docs/workflows.md
+#                 (ans["synthesize cited answer"]), not the word "and".
+#   accomplis   — the French phrase "faits accomplis" in SKILL.md, the correct
+#                 term of art; not a truncation of "accomplish".
+#   NEVERs      — plural of the all-caps "NEVER" in CONTRIBUTING.md's style
+#                 note ("Avoid all-caps MUSTs and NEVERs"), not a misspelling
+#                 of "never".
 #
 # NOT listed here, deliberately: `privilged` in wiki_lint.py. That is a
 # misspelling on purpose — it is the worked example in a comment explaining why
@@ -18,5 +36,5 @@
 # targeted inline `codespell:ignore` at the one line that needs it instead.
 
 [codespell]
-ignore-words-list = unparseable,re-use
-skip = .git,__pycache__,*.png,*.pdf,*.svg,worktrees
+ignore-words-list = unparseable,re-use,re-uses,afterAll,caf,ans,accomplis,NEVERs
+skip = .git,__pycache__,*.png,*.pdf,*.svg,worktrees,pnpm-lock.yaml
