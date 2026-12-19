@@ -1,0 +1,11 @@
+{
+  "layer_name": "llm-wiki-plugin",
+  "order": 50,
+  "description": "LLM Wiki plugin — LLM-curated knowledge base. Contributes the llm-wiki skill; installed as a dependency by agent-config setup.sh and auto-discovered as a layer for skill linking.",
+  "commands": null,
+  "skills": "skills",
+  "agents": null,
+  "settings": null,
+  "mcp": null,
+  "fragments": null
+}
